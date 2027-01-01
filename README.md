@@ -24,7 +24,7 @@ Unduh disini: <a href="https://github.com/misn-santech/VaySoft-PDF-Extractor/raw
 
 > **Catatan:** Aplikasi ini hanya menangani file hasil VaySoft PDF to EXE Converter. File `.exe` lain akan ditandai gagal tanpa membuat file sampah. Watermark versi trial milik VaySoft ditambahkan saat *viewer* ditampilkan, bukan disisipkan ke dalam PDF asli sehingga PDF yang diekstrak bersih.
 
-## Mode Command-Line (opsional)
+## Mode Command-Line
 
 Untuk pemrosesan otomatis tanpa GUI:
 
