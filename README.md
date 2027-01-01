@@ -22,7 +22,7 @@ File `.exe` tersebut sebenarnya adalah *self-extracting executable*: PDF disisip
 4. Klik **Export PDF**.
 5. File `.pdf` akan muncul di folder tempat file `.exe` berada.
 
-> **Catatan:** Aplikasi ini hanya menangani file hasil VaySoft PDF to EXE Converter. File `.exe` lain akan ditandai gagal tanpa membuat file sampah. Watermark versi trial milik VaySoft ditambahkan saat *viewer* ditampilkan, bukan disisipkan ke dalam PDF asli — sehingga PDF yang diekstrak bersih.
+> **Catatan:** Aplikasi ini hanya menangani file hasil VaySoft PDF to EXE Converter. File `.exe` lain akan ditandai gagal tanpa membuat file sampah. Watermark versi trial milik VaySoft ditambahkan saat *viewer* ditampilkan, bukan disisipkan ke dalam PDF asli sehingga PDF yang diekstrak bersih.
 
 ## Mode Command-Line (opsional)
 
