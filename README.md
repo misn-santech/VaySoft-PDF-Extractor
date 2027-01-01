@@ -34,13 +34,6 @@ Untuk pemrosesan otomatis tanpa GUI:
 
 Argumen `--selftest` juga menerima path folder (memproses semua `*.exe` di dalamnya). Jika `--out-dir` tidak diisi, hasil disimpan ke folder temporary sistem. Ringkasan proses ditulis ke `extract_log.txt` di folder hasil.
 
-## Cara Kerja Singkat
-
-1. Membaca tabel section PE untuk menemukan awal data *overlay* di akhir file.
-2. Memverifikasi tanda tangan overlay VaySoft dan rantai blok metadata terkompresi (`zlib`).
-3. Mendekripsi payload PDF: XOR **4 bit rendah** tiap byte secara berulang dengan kunci 12 byte `@;LD-sdklsfb` (4 bit tinggi tidak berubah).
-4. Memverifikasi header `%PDF-` dan penanda akhir `%%EOF`, membuang byte padding, lalu menyimpan PDF.
-
 ## Persyaratan
 
 - Windows (32/64-bit)
