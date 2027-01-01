@@ -1,0 +1,16 @@
+# Source script tidak ikut di-push; rilisan GitHub hanya file .exe + README.md
+vaysoft_pdf_extractor.py
+
+# Python / PyInstaller artifacts
+__pycache__/
+*.py[cod]
+*.spec
+build/
+dist/
+
+# Aset ikon (sudah tertanam di dalam .exe saat build)
+icon.png
+icon.ico
+
+# Log yang dibuat aplikasi saat mode CLI
+extract_log.txt
