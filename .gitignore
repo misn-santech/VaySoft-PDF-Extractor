@@ -14,3 +14,5 @@ icon.ico
 
 # Log yang dibuat aplikasi saat mode CLI
 extract_log.txt
+
+.gitignore
