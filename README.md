@@ -1,6 +1,6 @@
 # VaySoft PDF Extractor
 
-Aplikasi Windows untuk **mengekstrak kembali file PDF asli** dari file `.exe` yang dibuat dengan **VaySoft PDF to EXE Converter** (termasuk versi trial).
+Aplikasi Windows untuk **mengekstrak kembali file PDF asli** dari file `.exe` yang dibuat dengan **VaySoft PDF to EXE Converter** (termasuk versi trial). Biasa saya gunakan untuk export file materi .exe dari dosen.
 
 File `.exe` tersebut sebenarnya adalah *self-extracting executable*: PDF disisipkan di akhir file (overlay) dalam bentuk terenkripsi sederhana, lalu ditampilkan lewat kontrol Adobe Reader saat dijalankan. Aplikasi ini memulihkan PDF-nya **tanpa menjalankan file `.exe` input sama sekali**.
 
