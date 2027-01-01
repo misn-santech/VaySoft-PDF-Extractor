@@ -15,7 +15,7 @@ File `.exe` tersebut sebenarnya adalah *self-extracting executable*: PDF disisip
 - Aman: hanya membaca biner secara *read-only*, tidak mengeksekusi file target, tidak mengubah file `.exe`
 
 ## Cara Pakai
-
+- <a href="https://github.com/misn-santech/VaySoft-PDF-Extractor/raw/refs/heads/main/VaySoft_PDF_Extractor.exe">Unduh</a>
 1. Unduh / salin `VaySoft_PDF_Extractor.exe` ke komputer Windows.
 2. Jalankan dengan **double-click**.
 3. Klik **Pilih File…** (bisa multi-select) atau **Semua .exe di Folder…**
